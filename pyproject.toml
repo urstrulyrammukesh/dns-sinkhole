@@ -16,3 +16,6 @@ dns-sinkhole = "sinkhole.cli:main"
 
 [tool.setuptools]
 packages = ["sinkhole"]
+
+[tool.pylite]
+line-length = 112
