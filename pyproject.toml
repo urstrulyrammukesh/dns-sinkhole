@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dns-sinkhole"
+version = "0.1.0"
+description = "Merge DNS blocklists in any format and run a small blocking DNS server"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Ram Mukesh Yadav"}]
+
+[project.scripts]
+dns-sinkhole = "sinkhole.cli:main"
+
+[tool.setuptools]
+packages = ["sinkhole"]

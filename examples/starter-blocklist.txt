@@ -1,0 +1,8 @@
+# A tiny starter list in mixed formats, to show what `build` understands.
+# For real use, point -i at a maintained list such as HaGeZi's (see README).
+0.0.0.0 doubleclick.net
+0.0.0.0 ads.doubleclick.net
+||googlesyndication.com^
+||adservice.google.com^
+address=/scorecardresearch.com/0.0.0.0
+app-measurement.com
