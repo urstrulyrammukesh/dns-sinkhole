@@ -14,7 +14,7 @@ git clone https://github.com/urstrulyrammukesh/dns-sinkhole && cd dns-sinkhole
 
 # 1. one clean list from several sources (files or URLs)
 python -m sinkhole build \
-  -i examples/starter-blocklist.txt https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/domains/light.txt \
+  -i examples/starter-blocklist.txt https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt \
   -a examples/allowlist.txt -f plain -o blocked.txt
 
 # 2. run the server (port 5353 needs no root)
